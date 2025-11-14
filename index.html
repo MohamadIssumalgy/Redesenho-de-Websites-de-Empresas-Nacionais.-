@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Universidade Licungo - Instituição de ensino superior de qualidade e excelência em Moçambique">
+    <title>UniLicungo | Universidade Licungo</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="stylesheet" href="style/responsive.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <a href="tel:+258843403960"><i class="fas fa-phone"></i> +258 84 340 3960</a>
+                        <a href="mailto:unilicungo@unilicungo.ac.mz"><i class="fas fa-envelope"></i> unilicungo@unilicungo.ac.mz</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/unilicungo" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/licungo" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.youtube.com/@universidadelicungo1247" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar" id="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="#" class="logo">
+                        <span class="logo-text">Uni<span class="highlight">Licungo</span></span>
+                    </a>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#inicio" class="nav-link active">Início</a></li>
+                        <li class="dropdown">
+                            <a href="#universidade" class="nav-link">Universidade <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="mensagem-de-boas-vindas.html">Sobre Nós</a></li>
+                                <li><a href="mensagem-de-boas-vindas.html#missao">Missão e Visão</a></li>
+                                <li><a href="reitoria.html">Reitoria</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#ensino" class="nav-link">Ensino <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#graduacao">Graduação</a></li>
+                                <li><a href="#pos-graduacao">Pós-graduação</a></li>
+                                <li><a href="#ead">Ensino à Distância</a></li>
+                                <li><a href="#admissao">Admissão</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="faculdades.html" class="nav-link">Faculdades</a></li>
+                        <li><a href="#noticias" class="nav-link">Notícias</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                    
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-overlay"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title animate-fade-in">Bem-vindo à UniLicungo</h1>
+                        <p class="hero-subtitle animate-fade-in-delay">A maior instituição pública de ensino superior na região centro de Moçambique</p>
+                        <div class="hero-buttons animate-fade-in-delay-2">
+                            <a href="#sobre" class="btn btn-primary">Conhecer Mais</a>
+                            <a href="#admissao" class="btn btn-secondary">Candidatar-se</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="12000">0</h3>
+                        <p class="stat-label">Estudantes</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="450">0</h3>
+                        <p class="stat-label">Docentes</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="45">0</h3>
+                        <p class="stat-label">Cursos</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="6">0</h3>
+                        <p class="stat-label">Faculdades</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sobre Nós</span>
+                <h2 class="section-title">Bem-vindo à UniLicungo!</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">A Universidade Licungo, com sede na Cidade de Quelimane, é uma pessoa colectiva de direito público dotada de personalidade jurídica e goza de autonomia estatutária e regulamentar, científica, pedagógica, administrativa, financeira, patrimonial e disciplinar.</p>
+                    <p>Criada ao abrigo do Decreto 3/2019 de 14 de Fevereiro no âmbito da reestruturação do Ensino Superior, ela engloba os recursos humanos, materiais e financeiros da extinta Universidade Pedagógica (Delegações de Quelimane e Beira) e funciona nas províncias da Zambézia e Sofala.</p>
+                    <p>Resultado da fusão da UP-Beira e UP-Quelimane, a UniLicungo nasce como a maior instituição pública de ensino superior na região centro de Moçambique.</p>
+                    <a href="mensagem-de-boas-vindas.html" class="btn btn-primary mt-4">Continuar Lendo</a>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Nossa Missão</h3>
+                        <p>Formar técnicos superiores com qualidade, de modo a que contribuam de forma criativa para um desenvolvimento económico sociocultural sustentável.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Nossa Visão</h3>
+                        <p>Ser uma instituição de ensino superior de qualidade e excelência no processo de ensino e aprendizagem, bem como nos serviços de investigação e extensão.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section section-padding" id="noticias">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Actualidades</span>
+                <h2 class="section-title">Últimas Notícias</h2>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/noticias/jornadas-cientificas-2024.jpg" alt="UNILICUNGO ENCERRA A VI EDIÇÃO DAS JORNADAS CIENTÍFICAS ESTUDANTIS – 2025" loading="lazy">
+                        <span class="news-category">Notícia</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 15 Outubro, 2025</span>
+                        </div>
+                        <h3 class="news-title">UNILICUNGO ENCERRA A VI EDIÇÃO DAS JORNADAS CIENTÍFICAS ESTUDANTIS – 2025</h3>
+                        <p class="news-excerpt">A Universidade Licungo realizou com sucesso a VI edição das Jornadas Científicas Estudantis, evento que promove a investigação e inovação académica...</p>
+                        <a href="noticia-jornadas-cientificas.html" class="news-link">Ler mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/noticias/graduacao-2024.jpg" alt="UNILICUNGO GRADUA 412 NOVOS PROFISSIONAIS PARA IMPULSIONAR O DESENVOLVIMENTO DE MOÇAMBIQUE" loading="lazy">
+                        <span class="news-category">Notícia</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 4 Outubro, 2025</span>
+                        </div>
+                        <h3 class="news-title">UNILICUNGO GRADUA 412 NOVOS PROFISSIONAIS</h3>
+                        <p class="news-excerpt">A cerimónia de graduação reuniu familiares, docentes e convidados especiais para celebrar a formação de 412 novos profissionais prontos para impulsionar o desenvolvimento do país...</p>
+                        <a href="noticia-graduacao.html" class="news-link">Ler mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="images/noticias/xibalo-2024.png" alt="UNILICUNGO ACOLHE O LANÇAMENTO DO LIVRO XIBALO – QUANDO MOÇAMBIQUE ERA PROVÍNCIA, DE NELSON MODA" loading="lazy">
+                        <span class="news-category">Notícia</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date"><i class="far fa-calendar"></i> 4 Novembro, 2025</span>
+                        </div>
+                        <h3 class="news-title">UNILICUNGO ACOLHE LANÇAMENTO DO LIVRO "XIBALO"</h3>
+                        <p class="news-excerpt">A universidade foi palco do lançamento do livro "XIBALO – QUANDO MOÇAMBIQUE ERA PROVÍNCIA", da autoria de Nelson Moda, numa cerimónia que destacou a importância da literatura moçambicana...</p>
+                        <a href="noticia-xibalo.html" class="news-link">Ler mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline">Ver Todas as Notícias</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Agenda</span>
+                <h2 class="section-title">Próximos Eventos</h2>
+            </div>
+            <div class="events-slider">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">03</span>
+                        <span class="month">Nov</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Jornadas Científicas 2025</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Campus Murrópuè</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">22</span>
+                        <span class="month">Out</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Feira de Saúde</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Faculdade de Ciências e Tecnologia</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">27</span>
+                        <span class="month">Out</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Conferência Internacional</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Auditório Principal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Systems -->
+    <section class="systems-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Acesso Rápido</span>
+                <h2 class="section-title">Sistemas Online</h2>
+            </div>
+            <div class="systems-grid">
+                <a href="https://sigeul.unilicungo.ac.mz/" class="system-card" target="_blank">
+                    <div class="system-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>SIGEUL</h3>
+                    <p>Sistema de Gestão Universitária</p>
+                </a>
+                <a href="https://moodle.unilicungo.ac.mz/" class="system-card" target="_blank">
+                    <div class="system-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>EAD-UL</h3>
+                    <p>Plataforma de Ensino à Distância</p>
+                </a>
+                <a href="https://mail.unilicungo.ac.mz/" class="system-card" target="_blank">
+                    <div class="system-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Webmail</h3>
+                    <p>Correio Electrónico Institucional</p>
+                </a>
+                <a href="http://197.249.65.29/repositorio/" class="system-card" target="_blank">
+                    <div class="system-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Repositório</h3>
+                    <p>Documentos Académicos</p>
+                </a>
+                <a href="http://197.249.65.29/unilicungo/opac_css/" class="system-card" target="_blank">
+                    <div class="system-icon">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>Biblioteca Virtual</h3>
+                    <p>Recursos Bibliográficos Online</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para começar a sua jornada académica?</h2>
+                <p>Junte-se a milhares de estudantes que escolheram a excelência</p>
+                <a href="#admissao" class="btn btn-light btn-lg">Candidatar-se Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Entre em Contacto</span>
+                <h2 class="section-title">Fale Connosco</h2>
+                <p style="max-width: 700px; margin: 0 auto;">
+                    Estamos disponíveis para responder às suas questões e fornecer mais informações sobre a UniLicungo.
+                </p>
+            </div>
+            
+            <div class="content-wrapper" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-xxl); max-width: 1200px; margin: 0 auto;">
+                <!-- Contact Info -->
+                <div>
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-lg); font-size: 1.5rem;">
+                        <i class="fas fa-map-marker-alt"></i> Informações de Contacto
+                    </h3>
+                    
+                    <div class="info-cards" style="display: flex; flex-direction: column; gap: var(--spacing-md);">
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>Estrada Regional nº 642, Campus de Murrópuè<br>Quelimane, Zambézia, Moçambique</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p><a href="tel:+258843403960" style="color: var(--text-color);">+258 84 340 3960</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:unilicungo@unilicungo.ac.mz" style="color: var(--text-color);">unilicungo@unilicungo.ac.mz</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 7h30 - 16h00<br>Sábado: 7h30 - 12h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: var(--spacing-xl);">
+                        <h4 style="margin-bottom: var(--spacing-md);">Siga-nos nas Redes Sociais</h4>
+                        <div class="social-links" style="display: flex; gap: var(--spacing-sm);">
+                            <a href="https://web.facebook.com/unilicungo" target="_blank" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--primary-color); color: white; border-radius: var(--radius-full); transition: all 0.3s ease;">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://x.com/licungo" target="_blank" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--primary-color); color: white; border-radius: var(--radius-full); transition: all 0.3s ease;">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@universidadelicungo1247" target="_blank" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--primary-color); color: white; border-radius: var(--radius-full); transition: all 0.3s ease;">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div>
+                    <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-lg); font-size: 1.5rem;">
+                        <i class="fas fa-paper-plane"></i> Envie-nos uma Mensagem
+                    </h3>
+                    
+                    <form class="contact-form" style="background: white; padding: var(--spacing-xl); border-radius: var(--radius-xl); box-shadow: var(--shadow-md);">
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <label for="name" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 600; color: var(--text-color);">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--gray-300); border-radius: var(--radius-md); font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <label for="email" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 600; color: var(--text-color);">Email *</label>
+                            <input type="email" id="email" name="email" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--gray-300); border-radius: var(--radius-md); font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <label for="phone" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 600; color: var(--text-color);">Telefone</label>
+                            <input type="tel" id="phone" name="phone" style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--gray-300); border-radius: var(--radius-md); font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: var(--spacing-md);">
+                            <label for="subject" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 600; color: var(--text-color);">Assunto *</label>
+                            <input type="text" id="subject" name="subject" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--gray-300); border-radius: var(--radius-md); font-size: 1rem;">
+                        </div>
+                        
+                        <div style="margin-bottom: var(--spacing-lg);">
+                            <label for="message" style="display: block; margin-bottom: var(--spacing-xs); font-weight: 600; color: var(--text-color);">Mensagem *</label>
+                            <textarea id="message" name="message" rows="5" required style="width: 100%; padding: var(--spacing-sm); border: 1px solid var(--gray-300); border-radius: var(--radius-md); font-size: 1rem; resize: vertical;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3 class="footer-title">Universidade Licungo</h3>
+                        <p>A maior instituição pública de ensino superior na região centro de Moçambique.</p>
+                        <div class="footer-social">
+                            <a href="https://web.facebook.com/unilicungo" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/licungo" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.youtube.com/@universidadelicungo1247" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-subtitle">Links Úteis</h4>
+                        <ul class="footer-links">
+                            <li><a href="#sobre">Sobre Nós</a></li>
+                            <li><a href="#faculdades">Faculdades</a></li>
+                            <li><a href="#investigacao">Investigação</a></li>
+                            <li><a href="#admissao">Admissão</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-subtitle">Ensino</h4>
+                        <ul class="footer-links">
+                            <li><a href="#graduacao">Graduação</a></li>
+                            <li><a href="#pos-graduacao">Pós-graduação</a></li>
+                            <li><a href="#ead">Ensino à Distância</a></li>
+                            <li><a href="#">Outros Cursos</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-subtitle">Contacto</h4>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> Estrada Regional nº 642, Campus de Murrópuè</li>
+                            <li><i class="fas fa-phone"></i> +258 84 340 3960</li>
+                            <li><i class="fas fa-envelope"></i> unilicungo@unilicungo.ac.mz</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Universidade Licungo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
